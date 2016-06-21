@@ -41,5 +41,60 @@ typeof 'supu'- string
 
 _ binary operter_: -
 (-(10-2)=-8
+**Boolean  **
+
+Boolean value distinguish between 2 possible cases ie. yes or no(true or false)
+
+ console.log(3<2)-- false
+
+console.log(3>2)-- true
+
+Upper case letter are always less than lowercase letter. ie. z<a (true)
+
+There is one vale that is not equal to it self. ie. NaN=Nan(false)
+
+**Logical operator**:(and ,or and not)
+
+**AND:**
+
+true && true-- true
+
+true && false-- false
+
+false&& false --false
+
+false && false--false
+
+**OR:**
+
+true || true- true
+
+true|| false --true
+
+false|| true-- true
+
+false || false-- false
+
+
+**NOT:(!)**
+
+! true- false
+
+!false-true
+
+  
 
 _Ternary operator_: takes 3 value
+  true?1:2
+If the condition will be true then result will be 1 else 2.
+ 
+There are 2 special values .
+
+1.undefined
+
+2.null
+
+They used to denote the absence of meaning full values. they are  themselves values  but  they carry no information
+
+Undefined means a variable  is declared but not  assigned any value,   whereas  we can assign  null  value to a variable which means that value is empty.
+
