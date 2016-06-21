@@ -98,3 +98,18 @@ They used to denote the absence of meaning full values. they are  themselves val
 
 Undefined means a variable  is declared but not  assigned any value,   whereas  we can assign  null  value to a variable which means that value is empty.
 
+Automatic Type Conversion:
+
+8*null=0
+
+"5"-1=4
+
+"5"+1=51(concatenate)
+
+"five"*2=NaN
+
+false===0(true)
+
+
+
+
