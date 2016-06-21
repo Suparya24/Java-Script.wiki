@@ -1,5 +1,5 @@
- chapter 1: **Value,Type and Operator**
-
+chapter 1: **Value,Type and Operator**
+ 
 **Value:**
 
 A chunk of bits that represent a piece  of information is known as value. Every  value has a type which determines its role.
