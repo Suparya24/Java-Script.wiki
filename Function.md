@@ -127,9 +127,12 @@ var isEven=function(value){
   isEven(result);
 }
 
- console.log(isEven(50));
- console.log(isEven(75));
- console.log(isEven(-1));
+ console.log(isEven(50));// isTrue
+
+ console.log(isEven(75));//isOdd
+
+ console.log(isEven(-1));//Maximum call stack size exceeded
+
 
 3.
 
@@ -146,4 +149,3 @@ Answer:
 
  
  
-
