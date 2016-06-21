@@ -1,11 +1,11 @@
-Function"
+**Function:**
 
  Functions  are the concept of wrapping  a piece of program  which we can use through out the program  where we need. It gives the concept of reuse ability.in java Script functions  are object type. functions always returns a value. There should be a return statement along with  the value produce by the function, If it does not return any value then . 
 
  Function declaration  stats with the keyword 'Function' followed by the function name. A function  have  set of parameters and body which contains  the  statements which  will execute when the function  is called. 
  A function can have multiple parameters or no parameters.
 
- Declaration:
+** Declaration:**
 
  function functionName(parameters/alias){
  //body
@@ -46,7 +46,7 @@ var square = function() {
 console.log(square());
 
 
-Call Stack:
+**Call Stack:**
 
    while a program is running , the computer must have to  remember  the   context , from which function was called. The place where the computer stores the context is a call stack. 
 Each time a function is called, the current context is put on top of this “stack”. When the function returns, it removes the top context from the stack and uses it to continue execution.
@@ -77,7 +77,66 @@ Optional Arguments:
 // result : Hello in the alert box
 
   alert()  accepts only 1 argument. If you will pass more than one it will accept the 1st argument, and ignore the others.
- In java script if you give too many arguments, the extra  will be ignored and  if you provide too less the missing parameter taken as undefined.
+ In java script if you give too many arguments, the extra  will be ignored and  if you provide too less the missing parameter taken as undefined
+
+**Recursion**
+
+when the function calls itself  is know an recursion.
+
+var num = 8
+ 
+//recursive
+var factorial = function(n) {
+    if(n == 0) {
+        return 1
+    } else {
+        return n * factorial(n - 1);
+    }
+}
+ 
+console.log(factorial(num));
+//40320
+
+**Exercise:**
+
+**1.Write a function min that takes two arguments and returns their minimum.**
+
+Answer:
+var min= function(val1,val2){
+  console.log(Math.min(val1,val2));
+}
+
+min(10,20);
+
+2.
+
+Answer:
+var isEven=function(value){
+
+   var result= value-2;
+   if(result<0){
+     return;
+   }
+   if(result===0){   
+     return 'isEven';
+   } 
+  if(result===1){
+     return 'isOdd';
+   }
+  
+  isEven(result);
+}
+
+ console.log(isEven(50));
+ console.log(isEven(75));
+ console.log(isEven(-1));
+
+3.
+
+Answer:
+
+
+
 
 
 
@@ -87,8 +146,4 @@ Optional Arguments:
 
  
  
-
-
-
-
 
